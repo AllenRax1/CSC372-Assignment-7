@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<!--
+  Name: Allen Orozco Lopez
+  Date: 11.01.2025
+  CSC 372-01
+
+  This is the index.html page for my  JokeBoook Fullstack App. We are using localhost:3000 as our backend server.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Assignment 7: The Jokebook website!</title>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <h1>The Jokebook website!</h1>
+
+  <button id="load-categories">Load Categories</button>
+  <ul id="category-list"></ul>
+
+  <h2>Get Jokes by Category</h2>
+  <input type="text" id="category-input" placeholder="Enter category name" />
+  <button id="load-jokes">Load Jokes</button>
+  <ul id="joke-list"></ul>
+
+  <h2>Random Joke</h2>
+  <button id="load-random">Get Random Joke</button>
+  <p id="random-joke"></p>
+
+  <h2>Add a Joke</h2>
+  <input type="text" id="new-category" placeholder="Category" />
+  <input type="text" id="new-setup" placeholder="Setup" />
+  <input type="text" id="new-delivery" placeholder="Delivery" />
+  <button id="add-joke">Add Joke</button>
+  <p id="add-result"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
